@@ -1,0 +1,6 @@
+# Grand Teton E-Commerce
+.next/
+node_modules/
+next-env.d.ts
+.env*
+*.tsbuildinfo
