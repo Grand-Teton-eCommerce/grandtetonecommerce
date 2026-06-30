@@ -10,9 +10,9 @@ export default function ProblemSection() {
 
           {/* Left: Headline */}
           <AnimatedSection>
-            <SectionLabel className="mb-6">The Problem</SectionLabel>
+            <SectionLabel className="mb-6">The Climb</SectionLabel>
             <h2 className="font-serif text-display-lg text-ink text-balance leading-tight">
-              Most Agencies Are Built Wrong For You.
+              Every Brand Hits a Wall. Most Don&apos;t Know Why.
             </h2>
           </AnimatedSection>
 

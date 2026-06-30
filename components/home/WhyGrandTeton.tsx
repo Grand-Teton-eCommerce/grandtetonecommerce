@@ -10,7 +10,7 @@ export default function WhyGrandTeton() {
         <AnimatedSection className="text-center mb-16">
           <SectionLabel light className="mb-4">Why Grand Teton</SectionLabel>
           <h2 className="font-serif text-display-lg text-white text-balance">
-            Small Team. Deep Expertise. Real Ownership.
+            We&apos;ve Made the Climb. We Know What It Takes.
           </h2>
         </AnimatedSection>
 

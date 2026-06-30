@@ -40,14 +40,14 @@ export default function HeroSection() {
           {...fadeUp(0.15)}
           className="font-serif text-display-xl text-white text-balance mb-6 max-w-4xl mx-auto"
         >
-          The Growth Partner Your Agency Isn&apos;t.
+          We Know the Route.
         </motion.h1>
 
         <motion.p
           {...fadeUp(0.3)}
           className="font-sans text-lg md:text-xl text-white/80 leading-relaxed max-w-2xl mx-auto mb-10"
         >
-          A focused ecommerce micro-agency helping Shopify brands scale with disciplined strategy and reliable execution. No bloat. No hand-offs. No shortcuts.
+          Scaling a Shopify brand is hard. The terrain is steep, the path isn&apos;t obvious, and most agencies hand you a map they&apos;ve never walked. We&apos;ve made the climb — and we know the way up.
         </motion.p>
 
         <motion.div
