@@ -34,7 +34,7 @@ export default function ServicesOverview() {
         <AnimatedSection className="text-center mb-16">
           <SectionLabel className="mb-4">Our Services</SectionLabel>
           <h2 className="font-serif text-display-lg text-ink text-balance">
-            Three Services. One Focus: Revenue.
+            Three Routes to Revenue. We&apos;ve Mapped All of Them.
           </h2>
         </AnimatedSection>
 

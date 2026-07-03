@@ -7,8 +7,8 @@ export default function BottomCTA() {
     <section className="relative py-32 lg:py-40 overflow-hidden">
       {/* Background */}
       <Image
-        src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1920&q=80"
-        alt="Aerial view of Grand Teton mountain range"
+        src="https://images.unsplash.com/photo-1543039264-d43a2f6cba61?w=1920&q=80"
+        alt="Hiker ascending a mountain trail at dawn"
         fill
         className="object-cover object-center"
         sizes="100vw"
@@ -19,10 +19,10 @@ export default function BottomCTA() {
       <div className="relative z-10 max-w-3xl mx-auto px-6 lg:px-8 text-center">
         <AnimatedSection>
           <p className="font-sans text-label font-semibold uppercase tracking-widest text-amber mb-6">
-            Ready To Climb?
+            Start the Climb
           </p>
           <h2 className="font-serif text-display-lg text-white text-balance mb-6">
-            Ready to Scale With Clarity?
+            Ready to Move? We Know the Way.
           </h2>
           <p className="font-sans text-lg text-white/75 leading-relaxed mb-10">
             We work with a small number of Shopify brands at a time. If you&apos;re looking for a focused partner who knows the climb — let&apos;s talk.

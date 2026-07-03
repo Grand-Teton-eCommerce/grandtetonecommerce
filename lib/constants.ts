@@ -8,10 +8,10 @@ export const NAV_LINKS: NavLink[] = [
 ]
 
 export const SOCIAL_PROOF: SocialProofItem[] = [
-  { stat: '7+', label: 'Active Clients' },
-  { stat: 'Millions', label: 'in Ad Spend Managed' },
-  { stat: '2018', label: 'Shopify-Focused Since' },
-  { stat: 'Senior-Level', label: 'Execution. Every Account.' },
+  { stat: '7+', label: 'Brands Climbing With Us' },
+  { stat: 'Millions', label: 'in Ad Spend Guided' },
+  { stat: '2018', label: 'On the Shopify Trail Since' },
+  { stat: 'Senior-Level', label: 'Hands on Every Account' },
 ]
 
 export const SERVICES: Service[] = [
@@ -19,7 +19,7 @@ export const SERVICES: Service[] = [
     title: 'Paid Media (Meta)',
     tagline: 'Meta Ads Built for Scale, Not Spikes.',
     description:
-      'Most agencies optimize for short-term ROAS. We build media strategies designed for sustainable, long-term growth. Smarter audience architecture, disciplined creative testing, and budget management that scales with your brand — not against it.',
+      'Most agencies chase the next spike. We map the whole terrain first, then build a media strategy for a steady, sustainable ascent. Smarter audience architecture, disciplined creative testing, and budget management that climbs with your brand instead of fighting it.',
     included: [
       'Full campaign strategy and structure',
       'Creative briefing and testing frameworks',
@@ -34,7 +34,7 @@ export const SERVICES: Service[] = [
     title: 'Email & SMS Marketing',
     tagline: 'Retention Systems That Compound.',
     description:
-      'Klaviyo-based email and SMS programs that do two things: bring customers back and increase what they spend. We build the flows, manage the campaigns, and optimize continuously.',
+      'Every dollar you\'ve already earned is a foothold. Klaviyo-based email and SMS programs bring customers back and grow what they spend, so your gains compound, route by route. We build the flows, manage the campaigns, and optimize continuously.',
     included: [
       'Flow architecture (welcome, abandoned cart, post-purchase, win-back, and more)',
       'Weekly campaign execution',
@@ -49,7 +49,7 @@ export const SERVICES: Service[] = [
     title: 'Conversion Rate Optimization',
     tagline: 'Turn More Traffic Into Customers.',
     description:
-      'You\'re already paying to drive traffic. CRO makes that traffic more valuable. We audit your funnel, identify the biggest leaks, and systematically test improvements — tied to revenue, not guesses.',
+      'You\'ve worked to get traffic up the mountain — CRO makes sure it reaches the top. We audit your funnel, find the spots where momentum slips, and systematically test the footholds that move revenue — tied to results, not guesses.',
     included: [
       'Full funnel audit',
       'Offer and pricing review',
@@ -127,20 +127,20 @@ export const CASE_STUDIES: CaseStudy[] = [
 
 export const PILLARS: Pillar[] = [
   {
-    title: 'Focus',
-    body: "We don't offer everything. We offer what works. No scope creep, no distractions. Three services, one goal: your revenue.",
+    title: "We've Been There",
+    body: "We've built and scaled our own brands from the ground up. That ownership changes every decision we make on your account — we treat your climb like it's our own.",
   },
   {
-    title: 'Reliability',
-    body: 'Senior-level operators on every account. Consistent execution. Transparent reporting. You always know what we\'re doing and why.',
+    title: 'We Know the Route',
+    body: 'Senior operators on every account, no hand-offs to juniors. We\'ve mapped the path from stalled to scaling across dozens of brands, so you\'re not finding the way alone.',
   },
   {
-    title: 'Scale',
-    body: 'Growth that compounds. Systems and strategy built to last, not spike. We build the infrastructure for long-term wins.',
+    title: 'We Stay Focused',
+    body: "We don't offer everything — we offer what works. Three services, one goal: your revenue. No scope creep, no distractions, no detours off the trail.",
   },
   {
-    title: 'Accountability',
-    body: "We act like it's our business. Because we've built our own brands too. Real skin in the game changes how decisions get made.",
+    title: "You'll Always Know Where You Stand",
+    body: 'Transparent reporting tied to revenue, not vanity metrics. At every step of the climb you know exactly what we\'re doing, why, and what it\'s producing.',
   },
 ]
 
